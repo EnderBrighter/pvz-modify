@@ -4586,15 +4586,15 @@ x3
 回旋镖射手
 
 [F26_BOOMERANG_TOOLTIP]
-发射可穿透三名僵尸并折返的回旋镖。
+发射穿透整行僵尸并折返的回旋镖。
 
 [F26_BOOMERANG_DESCRIPTION]
-向前方投掷回旋镖，往返均可穿透敌人。
+回旋镖穿透前方整行，数量不限，往返各伤害一次。
 {SHORTLINE}
 {KEYWORD}韧性：{STAT}300
-{KEYWORD}威力：{STAT}20×2点/2.8s(最多穿3怪)
+{KEYWORD}威力：{STAT}20×2点/2.9s(整行穿透)
 {KEYWORD}范围：{STAT}前方整行
-{KEYWORD}能量豆：{STAT}5秒连发并向邻行齐射
+{KEYWORD}能量豆：{STAT}向上下左右连续发射回旋镖
 {SHORTLINE}
 {FLAVOR}他一直很自豪自己丢出去的东西，
 从来不需要弯腰去捡回来。

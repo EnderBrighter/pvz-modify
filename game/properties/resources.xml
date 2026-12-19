@@ -15029,6 +15029,10 @@
 
   <Image id="BACKGROUND5W" path="background5W" ddsurface="" a8r8g8b8="" />
 <Image id="R19_ROOF_MASK" path="background5_gameover_mask" />
+<Image id="B19_MASK1" path="background1_gameover_mask" />
+<Image id="B19_MASK2" path="background2_gameover_mask" />
+<Image id="B19_MASK4" path="background4_gameover_mask" />
+<Image id="B19_MASK6" path="background6_gameover_mask" />
 <Image id="R19_POOL_MASK" path="background3_gameover_mask" />
 
 
@@ -15409,6 +15413,24 @@
 <Image id="F26_FR_ZOMBIE_OUTERARM_LOWER" path="f26_fr_zombie_outerarm_lower" />
 <Image id="F26_GG_ZOMBIE_GARGANTUAR_HEAD" path="f26_gg_zombie_gargantuar_head" />
 <Image id="F26_PROTECT_TILE" path="f26_protect_tile" />
+<Image id="B19_FEET" path="b19_feet" />
+<Image id="B19_BODY" path="b19_body" />
+<Image id="B19_EYES" path="b19_eyes" />
+<Image id="B19_HUB" path="b19_hub" />
+<Image id="B19_PETAL" path="b19_petal" />
+<Image id="B19_LEFT" path="b19_left" />
+<Image id="B19_SPIN0" path="b19_spin0" />
+<Image id="B19_SPIN1" path="b19_spin1" />
+<Image id="B19_SPIN2" path="b19_spin2" />
+<Image id="B19_SPIN3" path="b19_spin3" />
+<Image id="B19_SPIN4" path="b19_spin4" />
+<Image id="B19_SPIN5" path="b19_spin5" />
+<Image id="B19_SPIN6" path="b19_spin6" />
+<Image id="B19_SPIN7" path="b19_spin7" />
+<Image id="B19_SPIN8" path="b19_spin8" />
+<Image id="B19_SPIN9" path="b19_spin9" />
+<Image id="B19_SPIN10" path="b19_spin10" />
+<Image id="B19_SPIN11" path="b19_spin11" />
 <Image id="F26_BOOMERANG_PROJ" path="f26_boomerang_proj" />
 <Image id="F26_ARROW_UP" path="f26_arrow_up" />
 <Image id="F26_ARROW_DOWN" path="f26_arrow_down" />
