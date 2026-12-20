@@ -1,0 +1,26 @@
+Exception: Integer Divide by Zero (code 0xc0000094) at address 00588A34 in thread 1F30
+Module: PlantsVsZombies.exe
+Logical Address: 0001:00187A34
+
+00199838 00588A34 0001:00187A34 PlantsVsZombies.exe
+Params: 36345F18 0019FA98 0019FA98 361DEEC8
+
+
+EAX:02E4F000 EBX:001998BC ECX:02E40000 EDX:00000000 ESI:36345F18 EDI:02E404A8
+EIP:00588A34 ESP:00199754  EBP:00199838
+CS:0023 SS:002B DS:002B ES:002B FS:0053 GS:002B
+Flags:00010206
+
+Windows Ver: NT 6.2  Build 9200
+DDraw Ver: 
+DSound Ver: 
+
+Product: PlantsVsZombies
+Version: 1.0.0.1051
+Time Loaded: 00:00:33
+Fullscreen: ·ñ
+Primary ThreadId: 1F30
+Times Played: 0
+Build Num: 0
+Build Date: 
+

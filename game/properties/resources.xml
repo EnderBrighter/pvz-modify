@@ -13029,7 +13029,7 @@
 
 
 
-<Image id="CHALLENGE_THUMBNAILS" path="Challenge_Thumbnails_r22" cols="80" />
+<Image id="CHALLENGE_THUMBNAILS" path="Challenge_Thumbnails_r22" cols="85" />
 
 
 
@@ -15060,6 +15060,11 @@
   <Image id="BACKGROUND18" path="background18" ddsurface="" a8r8g8b8="" />
   <Image id="BACKGROUND19" path="background19" ddsurface="" a8r8g8b8="" />
   <Image id="BACKGROUND20" path="background20" ddsurface="" a8r8g8b8="" />
+  <Image id="BACKGROUND21" path="background21" ddsurface="" a8r8g8b8="" />
+  <Image id="SKYSTONE" path="SkyStone" ddsurface="" a8r8g8b8="" />
+  <Image id="SKYMOVE" path="SkyMove" ddsurface="" a8r8g8b8="" />
+  <Image id="SKYOFF" path="SkyOff" ddsurface="" a8r8g8b8="" />
+  <Image id="SKYON" path="SkyOn" ddsurface="" a8r8g8b8="" />
 
 
 
