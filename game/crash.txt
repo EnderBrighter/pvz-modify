@@ -1,15 +1,15 @@
-Exception: Integer Divide by Zero (code 0xc0000094) at address 00588A34 in thread 1F30
-Module: PlantsVsZombies.exe
-Logical Address: 0001:00187A34
+Exception: Access Violation (code 0xc0000005) at address 680C2000 in thread 6BE0
+Module: GDI42.dll
+Logical Address: 0007:00000000
 
-00199838 00588A34 0001:00187A34 PlantsVsZombies.exe
-Params: 36345F18 0019FA98 0019FA98 361DEEC8
+00199680 680C2000 TextOutA+6508B0 [(Unknown File Name)(0)+0x00000000]
+Params: 05CFA4C0 00199694 00000000 001996D8
 
 
-EAX:02E4F000 EBX:001998BC ECX:02E40000 EDX:00000000 ESI:36345F18 EDI:02E404A8
-EIP:00588A34 ESP:00199754  EBP:00199838
+EAX:00199694 EBX:67AAFFF4 ECX:05CFA4C0 EDX:00269000 ESI:001996D8 EDI:00000000
+EIP:680C2000 ESP:00199660  EBP:00199680
 CS:0023 SS:002B DS:002B ES:002B FS:0053 GS:002B
-Flags:00010206
+Flags:00010202
 
 Windows Ver: NT 6.2  Build 9200
 DDraw Ver: 
@@ -17,9 +17,9 @@ DSound Ver:
 
 Product: PlantsVsZombies
 Version: 1.0.0.1051
-Time Loaded: 00:00:33
+Time Loaded: 00:00:54
 Fullscreen: ·ñ
-Primary ThreadId: 1F30
+Primary ThreadId: 6BE0
 Times Played: 0
 Build Num: 0
 Build Date: 
