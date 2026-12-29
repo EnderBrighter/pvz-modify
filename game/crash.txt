@@ -1,15 +1,15 @@
-Exception: Access Violation (code 0xc0000005) at address 680C2000 in thread 6BE0
-Module: GDI42.dll
-Logical Address: 0007:00000000
+Unknown exception: (code 0xe06d7363) at address 75D18712 in thread 3410
+Module: KERNELBASE.dll
+Logical Address: 0001:00147712
 
-00199680 680C2000 TextOutA+6508B0 [(Unknown File Name)(0)+0x00000000]
-Params: 05CFA4C0 00199694 00000000 001996D8
+0019F9E8 75D18712 RaiseException+62 [(Unknown File Name)(0)+0x00000000]
+Params: E06D7363 00000001 00000003 0019FA14
 
 
-EAX:00199694 EBX:67AAFFF4 ECX:05CFA4C0 EDX:00269000 ESI:001996D8 EDI:00000000
-EIP:680C2000 ESP:00199660  EBP:00199680
+EAX:0019F990 EBX:0F557050 ECX:00000003 EDX:00000000 ESI:006A6668 EDI:243F5000
+EIP:75D18712 ESP:0019F990  EBP:0019F9E8
 CS:0023 SS:002B DS:002B ES:002B FS:0053 GS:002B
-Flags:00010202
+Flags:00000216
 
 Windows Ver: NT 6.2  Build 9200
 DDraw Ver: 
@@ -17,9 +17,9 @@ DSound Ver:
 
 Product: PlantsVsZombies
 Version: 1.0.0.1051
-Time Loaded: 00:00:54
+Time Loaded: 00:14:41
 Fullscreen: ·ñ
-Primary ThreadId: 6BE0
+Primary ThreadId: 3410
 Times Played: 0
 Build Num: 0
 Build Date: 
