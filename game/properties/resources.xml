@@ -15498,6 +15498,12 @@
 
 
 
+<Resources id="DelayLoad_SkylandDialogue">
+  <SetDefaults path="images" idprefix="IMAGE_" />
+  <Image id="SKYLAND_BOY" path="skyland_boy" ddsurface="" a8r8g8b8="" />
+  <Image id="SKYLAND_GIRL" path="skyland_girl" ddsurface="" a8r8g8b8="" />
+  <Image id="SKYLAND_DIALOG" path="skyland_dialog" ddsurface="" a8r8g8b8="" />
+</Resources>
 </ResourceManifest>
 
 

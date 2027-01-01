@@ -4820,3 +4820,13 @@ x3
 {SHORTLINE}
 {FLAVOR}棱镜草坚信阳光不该只用来种花，
 聚焦成光束才是最环保的拆甲方式。
+
+
+[SEED_CHOOSER_PROPELLER_WARNING]
+你没有选能对付螺旋桨僵尸的植物。
+确定要继续吗？ 
+
+
+[SEED_CHOOSER_BOTH_WARNING]
+气球僵尸和螺旋桨僵尸都会出现。
+你没选对空植物，确定要继续吗？ 
