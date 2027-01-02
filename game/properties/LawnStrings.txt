@@ -3753,7 +3753,7 @@ PopCap Games 出品
 {KEYWORD}佩戴：{STAT}豌豆射手
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
-{KEYWORD}攻击：{STAT}每1.4s发射一颗豌豆
+{KEYWORD}攻击：{STAT}每1.5s发射一颗豌豆(20伤)
 {SHORTLINE}
 {FLAVOR}他生前是个豌豆射手爱好者，死后终于实现了
 “以身相许”的梦想。
@@ -3771,7 +3771,7 @@ PopCap Games 出品
 {KEYWORD}佩戴：{STAT}双发射手
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
-{KEYWORD}攻击：{STAT}每次连发两颗豌豆
+{KEYWORD}攻击：{STAT}每1.5s连发两颗豌豆(共40伤)
 {SHORTLINE}
 {FLAVOR}他坚持认为“一发不够，两发才稳”，
 于是把另一颗豌豆也塞进了枪管。
@@ -3783,7 +3783,7 @@ PopCap Games 出品
 [WALLNUT_ZOMBIE_DESCRIPTION]
 坚果墙僵尸
 {SHORTLINE}
-{KEYWORD}韧性：{STAT}270
+{KEYWORD}韧性：{STAT}1100+270(坚果头1100+本体270)
 {KEYWORD}佩戴：{STAT}坚果墙
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
@@ -3799,10 +3799,11 @@ PopCap Games 出品
 [JALAPENO_ZOMBIE_DESCRIPTION]
 火爆辣椒僵尸
 {SHORTLINE}
-{KEYWORD}韧性：{STAT}270
+{KEYWORD}韧性：{STAT}500
 {KEYWORD}佩戴：{STAT}火爆辣椒
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
+{KEYWORD}攻击：{STAT}行进片刻自爆焚毁整行(1800伤)，并复燃同排熄灭火把僵尸
 {SHORTLINE}
 {FLAVOR}脾气和他的脑袋一样火爆。请勿在他面前讨论
 “辣椒炒肉”
@@ -3818,7 +3819,7 @@ PopCap Games 出品
 {KEYWORD}佩戴：{STAT}机枪射手
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
-{KEYWORD}攻击：{STAT}一次发射四颗豌豆
+{KEYWORD}攻击：{STAT}每1.5s连发四颗豌豆(共80伤)
 {SHORTLINE}
 {FLAVOR}他坚持认为自己只是“连发”，不算“扫射”
 ，
@@ -3834,6 +3835,7 @@ PopCap Games 出品
 {KEYWORD}佩戴：{STAT}窝瓜
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
+{KEYWORD}攻击：{STAT}靠近植物时跃起压扁目标格(1800伤)并同归于尽
 {SHORTLINE}
 {FLAVOR}他头上那只窝瓜一直处于“即将跳起”的紧张
 状态，
@@ -3845,7 +3847,7 @@ PopCap Games 出品
 [TALLNUT_ZOMBIE_DESCRIPTION]
 高坚果僵尸
 {SHORTLINE}
-{KEYWORD}韧性：{STAT}270
+{KEYWORD}韧性：{STAT}2200+270(高坚果头2200+本体270)
 {KEYWORD}佩戴：{STAT}高坚果
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
@@ -3967,8 +3969,7 @@ PopCap Games 出品
 {KEYWORD}佩戴：{STAT}樱桃炸弹
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
-{KEYWORD}攻击：{STAT}碰到植物或被打死时原地爆炸，范围 3
-x3
+{KEYWORD}攻击：{STAT}碰到植物或被打死时原地3x3爆炸(1800伤)
 {SHORTLINE}
 {FLAVOR}他头顶那颗樱桃是货真价实的樱桃炸弹，
 引线短得连他自己都害怕。
@@ -3984,8 +3985,7 @@ x3
 {KEYWORD}佩戴：{STAT}毁灭菇
 {KEYWORD}啃食伤害：{STAT}   100点/s
 {KEYWORD}速度：{STAT}约4-7s/格
-{KEYWORD}攻击：{STAT}碰到植物或被打死时爆炸，5x5，留下
-弹坑
+{KEYWORD}攻击：{STAT}碰到植物或被打死时5x5爆炸(1800伤)，留下弹坑
 {SHORTLINE}
 {FLAVOR}他的脑子被孢子泡成了糊状，
 只记得走到植物旁边，然后“砰”。
